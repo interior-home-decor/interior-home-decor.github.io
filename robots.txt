@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://interior-home-decor.github.io/std/sitemap.xml
+Sitemap: https://interior-home-decor.github.io/sitemap.xml
